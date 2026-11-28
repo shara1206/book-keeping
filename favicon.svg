@@ -1,1 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1f2a2e"/><circle cx="32" cy="32" r="18" fill="none" stroke="#2ec4a6" stroke-width="8"/><path d="M32 14a18 18 0 0 1 17 12" fill="none" stroke="#ff7a45" stroke-width="8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <!-- lucky red background, lit from the top -->
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#E3262F"/>
+      <stop offset="0.55" stop-color="#B0121B"/>
+      <stop offset="1" stop-color="#5E060C"/>
+    </radialGradient>
+    <!-- warm glow behind the bag -->
+    <radialGradient id="glow" cx="50%" cy="56%" r="42%">
+      <stop offset="0" stop-color="#FFD86B" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFD86B" stop-opacity="0"/>
+    </radialGradient>
+    <!-- polished gold -->
+    <linearGradient id="gold" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#FFF4B0"/>
+      <stop offset="0.25" stop-color="#FFD84A"/>
+      <stop offset="0.55" stop-color="#F2B014"/>
+      <stop offset="0.8" stop-color="#D08A00"/>
+      <stop offset="1" stop-color="#A86A00"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C98700"/>
+      <stop offset="1" stop-color="#8A5600"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE98A"/>
+      <stop offset="0.5" stop-color="#F5C02A"/>
+      <stop offset="1" stop-color="#B97800"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#3A0004" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" rx="220" fill="url(#bg)"/>
+  <circle cx="512" cy="580" r="420" fill="url(#glow)"/>
+
+  <g id="art">
+    <!-- coins behind the bag -->
+    <g filter="url(#shadow)">
+      <ellipse cx="250" cy="842" rx="118" ry="44" fill="url(#goldDark)"/>
+      <ellipse cx="250" cy="822" rx="118" ry="44" fill="url(#coin)"/>
+      <ellipse cx="250" cy="822" rx="84" ry="28" fill="none" stroke="#C98700" stroke-width="8"/>
+      <ellipse cx="780" cy="852" rx="112" ry="42" fill="url(#goldDark)"/>
+      <ellipse cx="780" cy="832" rx="112" ry="42" fill="url(#coin)"/>
+      <ellipse cx="780" cy="832" rx="80" ry="27" fill="none" stroke="#C98700" stroke-width="8"/>
+      <ellipse cx="780" cy="802" rx="112" ry="42" fill="url(#goldDark)"/>
+      <ellipse cx="780" cy="782" rx="112" ry="42" fill="url(#coin)"/>
+      <ellipse cx="780" cy="782" rx="80" ry="27" fill="none" stroke="#C98700" stroke-width="8"/>
+    </g>
+
+    <!-- the money bag -->
+    <g filter="url(#shadow)">
+      <!-- top tuft -->
+      <path d="M392 168 Q452 214 446 300 L578 300 Q572 214 632 168 Q588 196 552 182 Q532 210 512 210 Q492 210 472 182 Q436 196 392 168 Z" fill="url(#gold)"/>
+      <!-- body -->
+      <path d="M512 320 C 322 320 214 520 232 690 C 248 836 372 884 512 884 C 652 884 776 836 792 690 C 810 520 702 320 512 320 Z" fill="url(#gold)"/>
+      <!-- tie band -->
+      <rect x="414" y="290" width="196" height="58" rx="29" fill="url(#goldDark)"/>
+      <rect x="430" y="298" width="164" height="14" rx="7" fill="#FFE48A" opacity="0.7"/>
+    </g>
+    <!-- highlight on the bag -->
+    <path d="M330 520 C 350 430 420 372 486 360 C 420 410 372 480 360 600 C 352 660 300 620 330 520 Z" fill="url(#shine)"/>
+
+    <!-- embossed dollar sign -->
+    <text x="512" y="768" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="400" fill="#9A5E00" opacity="0.55">$</text>
+    <text x="506" y="760" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="400" fill="#FFF1A6">$</text>
+    <text x="510" y="764" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="400" fill="#C98700" opacity="0.9">$</text>
+
+    <!-- sparkles -->
+    <g fill="#FFF6C8">
+      <path d="M770 250 l16 52 l52 16 l-52 16 l-16 52 l-16 -52 l-52 -16 l52 -16 Z"/>
+      <path d="M236 330 l10 32 l32 10 l-32 10 l-10 32 l-10 -32 l-32 -10 l32 -10 Z" opacity="0.9"/>
+      <path d="M842 540 l8 26 l26 8 l-26 8 l-8 26 l-8 -26 l-26 -8 l26 -8 Z" opacity="0.8"/>
+    </g>
+  </g>
+</svg>
